@@ -208,21 +208,21 @@ export default function TodoItemComponent({ todo, allTags }: TodoItemProps) {
           <button
             onClick={() => setIsEditing(true)}
             disabled={deleteStatus === 'executing' || statusStatus === 'executing' || translateStatus === 'executing'}
-            className="text-indigo-600 hover:text-indigo-900 dark:text-indigo-400 dark:hover:text-indigo-300 disabled:opacity-50 rounded-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+            className="text-indigo-600 hover:text-indigo-900 dark:text-indigo-400 dark:hover:text-indigo-300 disabled:opacity-50"
           >
             Edit
           </button>
           <button
             onClick={handleDelete}
             disabled={deleteStatus === 'executing' || statusStatus === 'executing' || translateStatus === 'executing'}
-            className="text-red-600 hover:text-red-900 dark:text-red-400 dark:hover:text-red-300 disabled:opacity-50 rounded-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+            className="text-red-600 hover:text-red-900 dark:text-red-400 dark:hover:text-red-300 disabled:opacity-50"
           >
             {deleteStatus === 'executing' ? 'Deleting...' : 'Delete'}
           </button>
           <button
             onClick={() => execute({ id: todo.id })}
             disabled={deleteStatus === 'executing' || statusStatus === 'executing' || translateStatus === 'executing'}
-            className="text-purple-600 hover:text-purple-900 dark:text-purple-400 dark:hover:text-purple-300 disabled:opacity-50 rounded-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+            className="text-purple-600 hover:text-purple-900 dark:text-purple-400 dark:hover:text-purple-300 disabled:opacity-50"
           >
             {translateStatus === 'executing' ? 'Translating...' : 'Translate'}
           </button>
