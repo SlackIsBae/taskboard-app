@@ -222,7 +222,7 @@ export default function TodoItemComponent({ todo, allTags }: TodoItemProps) {
           <button
             onClick={() => execute({ id: todo.id })}
             disabled={deleteStatus === 'executing' || statusStatus === 'executing' || translateStatus === 'executing'}
-            className="text-green-600 hover:text-green-900 dark:text-green-400 dark:hover:text-green-300 disabled:opacity-50 rounded-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+            className="text-purple-600 hover:text-purple-900 dark:text-purple-400 dark:hover:text-purple-300 disabled:opacity-50 rounded-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
           >
             {translateStatus === 'executing' ? 'Translating...' : 'Translate'}
           </button>
