@@ -208,21 +208,21 @@ export default function TodoItemComponent({ todo, allTags }: TodoItemProps) {
           <button
             onClick={() => setIsEditing(true)}
             disabled={deleteStatus === 'executing' || statusStatus === 'executing' || translateStatus === 'executing'}
-            className="text-indigo-600 hover:text-indigo-900 dark:text-indigo-400 dark:hover:text-indigo-300 disabled:opacity-50"
+            className="px-2 py-1 text-sm rounded-md border border-indigo-600 dark:border-indigo-400 text-indigo-600 hover:text-indigo-900 dark:text-indigo-400 dark:hover:text-indigo-300 disabled:opacity-50"
           >
             Edit
           </button>
           <button
             onClick={handleDelete}
             disabled={deleteStatus === 'executing' || statusStatus === 'executing' || translateStatus === 'executing'}
-            className="text-red-600 hover:text-red-900 dark:text-red-400 dark:hover:text-red-300 disabled:opacity-50"
+            className="px-2 py-1 text-sm rounded-md border border-red-600 dark:border-red-400 text-red-600 hover:text-red-900 dark:text-red-400 dark:hover:text-red-300 disabled:opacity-50"
           >
             {deleteStatus === 'executing' ? 'Deleting...' : 'Delete'}
           </button>
           <button
             onClick={() => execute({ id: todo.id })}
             disabled={deleteStatus === 'executing' || statusStatus === 'executing' || translateStatus === 'executing'}
-            className="text-purple-600 hover:text-purple-900 dark:text-purple-400 dark:hover:text-purple-300 disabled:opacity-50"
+            className="px-2 py-1 text-sm rounded-md border border-green-600 dark:border-green-400 text-green-600 hover:text-green-900 dark:text-green-400 dark:hover:text-green-300 disabled:opacity-50"
           >
             {translateStatus === 'executing' ? 'Translating...' : 'Translate'}
           </button>
